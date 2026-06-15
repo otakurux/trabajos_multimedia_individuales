@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="clasificacion_texturas/clasificacion_texturas.csproj" />
+  <Project Path="filtrado_suavizado/filtrado_suavizado.csproj" Id="cbf48053-3a7f-4344-8b70-2c57030381b7" />
+</Solution>

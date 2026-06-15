@@ -1,0 +1,16 @@
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\bin\Debug\net10.0-windows\filtrado_suavizado.exe
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\bin\Debug\net10.0-windows\filtrado_suavizado.deps.json
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\bin\Debug\net10.0-windows\filtrado_suavizado.runtimeconfig.json
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\bin\Debug\net10.0-windows\filtrado_suavizado.dll
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\bin\Debug\net10.0-windows\filtrado_suavizado.pdb
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.Form1.resources
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.csproj.GenerateResource.cache
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.AssemblyInfoInputs.cache
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.AssemblyInfo.cs
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.csproj.CoreCompileInputs.cache
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.dll
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\refint\filtrado_suavizado.dll
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.pdb
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\filtrado_suavizado.genruntimeconfig.cache
+C:\Users\DEIVID\Desktop\multimedia\trabajos_multimedia\filtrado_suavizado\obj\Debug\net10.0-windows\ref\filtrado_suavizado.dll
